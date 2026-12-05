@@ -1,0 +1,261 @@
+{
+  "turnos": [
+    {
+      "dialogo": "Saludo y descripción",
+      "texto": "Hola",
+      "intencion_esperada": "saludo",
+      "intencion": "saludo",
+      "accion_esperada": "responder",
+      "accion": "responder",
+      "ok": true
+    },
+    {
+      "dialogo": "Saludo y descripción",
+      "texto": "¿Qué es BDCC?",
+      "intencion_esperada": "club",
+      "intencion": "club",
+      "accion_esperada": "responder",
+      "accion": "responder",
+      "ok": true
+    },
+    {
+      "dialogo": "Catálogo y actividades",
+      "texto": "¿Qué títulos competitivos ofrecen?",
+      "intencion_esperada": "juegos",
+      "intencion": "juegos",
+      "accion_esperada": "responder",
+      "accion": "responder",
+      "ok": true
+    },
+    {
+      "dialogo": "Catálogo y actividades",
+      "texto": "¿Qué tipo de eventos hacen?",
+      "intencion_esperada": "actividades",
+      "intencion": "actividades",
+      "accion_esperada": "responder",
+      "accion": "responder",
+      "ok": true
+    },
+    {
+      "dialogo": "Inscripción y contexto",
+      "texto": "Quiero inscribirme",
+      "intencion_esperada": "inscripcion",
+      "intencion": "inscripcion",
+      "accion_esperada": "pedir_juego",
+      "accion": "pedir_juego",
+      "ok": true
+    },
+    {
+      "dialogo": "Inscripción y contexto",
+      "texto": "SF6",
+      "intencion_esperada": "inscripcion",
+      "intencion": "inscripcion",
+      "accion_esperada": "responder",
+      "accion": "responder",
+      "ok": true
+    },
+    {
+      "dialogo": "Inscripción y contexto",
+      "texto": "¿Y el costo?",
+      "intencion_esperada": "costo",
+      "intencion": "costo",
+      "accion_esperada": "responder",
+      "accion": "responder",
+      "ok": true
+    },
+    {
+      "dialogo": "Aclaración de juego",
+      "texto": "Quiero inscribirme a Smash y SF6",
+      "intencion_esperada": "inscripcion",
+      "intencion": "inscripcion",
+      "accion_esperada": "pedir_juego",
+      "accion": "pedir_juego",
+      "ok": true
+    },
+    {
+      "dialogo": "Aclaración de juego",
+      "texto": "Smash",
+      "intencion_esperada": "inscripcion",
+      "intencion": "inscripcion",
+      "accion_esperada": "responder",
+      "accion": "responder",
+      "ok": true
+    },
+    {
+      "dialogo": "Sede y contacto",
+      "texto": "¿Dónde es el evento?",
+      "intencion_esperada": "lugar",
+      "intencion": "lugar",
+      "accion_esperada": "responder",
+      "accion": "responder",
+      "ok": true
+    },
+    {
+      "dialogo": "Sede y contacto",
+      "texto": "¿Cómo contacto al staff?",
+      "intencion_esperada": "contacto",
+      "intencion": "contacto",
+      "accion_esperada": "responder",
+      "accion": "responder",
+      "ok": true
+    },
+    {
+      "dialogo": "Cambio de juego",
+      "texto": "Hola, quiero inscribirme a SF6",
+      "intencion_esperada": "inscripcion",
+      "intencion": "inscripcion",
+      "accion_esperada": "responder",
+      "accion": "responder",
+      "ok": true
+    },
+    {
+      "dialogo": "Cambio de juego",
+      "texto": "¿Cuánto cuesta inscribirme a Fatal Fury?",
+      "intencion_esperada": "costo",
+      "intencion": "costo",
+      "accion_esperada": "responder",
+      "accion": "responder",
+      "ok": true
+    },
+    {
+      "dialogo": "Fuera del dominio",
+      "texto": "¿Va a llover mañana?",
+      "intencion_esperada": "fallback",
+      "intencion": "fallback",
+      "accion_esperada": "reformular",
+      "accion": "reformular",
+      "ok": true
+    },
+    {
+      "dialogo": "Fuera del dominio",
+      "texto": "¿Qué es un carro?",
+      "intencion_esperada": "fallback",
+      "intencion": "fallback",
+      "accion_esperada": "reformular",
+      "accion": "reformular",
+      "ok": true
+    },
+    {
+      "dialogo": "Fuera del dominio",
+      "texto": "¿Cómo está la temperatura?",
+      "intencion_esperada": "fallback",
+      "intencion": "inscripcion",
+      "accion_esperada": "reformular",
+      "accion": "pedir_juego",
+      "ok": false
+    },
+    {
+      "dialogo": "Continuidad de evidencia",
+      "texto": "Identifica este equipo",
+      "intencion_esperada": "equipo",
+      "intencion": "equipo",
+      "accion_esperada": "pedir_imagen",
+      "accion": "pedir_imagen",
+      "ok": true
+    },
+    {
+      "dialogo": "Reinicio y despedida",
+      "texto": "Cancelar",
+      "intencion_esperada": "cancelar",
+      "intencion": "cancelar",
+      "accion_esperada": "reiniciar",
+      "accion": "reiniciar",
+      "ok": true
+    },
+    {
+      "dialogo": "Reinicio y despedida",
+      "texto": "¿Y el costo?",
+      "intencion_esperada": "costo",
+      "intencion": "costo",
+      "accion_esperada": "pedir_juego",
+      "accion": "pedir_juego",
+      "ok": true
+    },
+    {
+      "dialogo": "Reinicio y despedida",
+      "texto": "Hasta luego",
+      "intencion_esperada": "despedida",
+      "intencion": "despedida",
+      "accion_esperada": "responder",
+      "accion": "responder",
+      "ok": true
+    }
+  ],
+  "controles": [
+    {
+      "caso": "Servicio HTTP activo y archivo visual presente",
+      "ok": true
+    },
+    {
+      "caso": "Sesiones independientes",
+      "ok": true
+    },
+    {
+      "caso": "Reinicio devuelve estado vacío",
+      "ok": true
+    },
+    {
+      "caso": "Entrada vacía devuelve HTTP 400",
+      "ok": true
+    },
+    {
+      "caso": "Estado alterado devuelve HTTP 400",
+      "ok": true
+    },
+    {
+      "caso": "Límite textual validado",
+      "ok": true
+    },
+    {
+      "caso": "Content-Type incompatible devuelve HTTP 415",
+      "ok": true
+    },
+    {
+      "caso": "Imagen inválida devuelve HTTP 422",
+      "ok": true
+    },
+    {
+      "caso": "Imagen de más de 5 MB rechazada",
+      "ok": true
+    },
+    {
+      "caso": "Solicitud trazable con mismo ID",
+      "ok": true
+    },
+    {
+      "caso": "Respuesta sin persistencia en caché",
+      "ok": true
+    },
+    {
+      "caso": "Ruta HTTP visual · camara",
+      "ok": true
+    },
+    {
+      "caso": "Ruta HTTP visual · audifonos",
+      "ok": true
+    },
+    {
+      "caso": "Ruta HTTP visual · laptop",
+      "ok": true
+    }
+  ],
+  "turnos_correctos": 19,
+  "intenciones_correctas": 19,
+  "total_turnos": 20,
+  "dialogos_correctos": 8,
+  "total_dialogos": 9,
+  "fuera_de_dominio_correctos": 2,
+  "total_fuera_de_dominio": 3,
+  "tiempos_ms": {
+    "texto": {
+      "n": 20,
+      "mediana": 1.26,
+      "p95": 2.54
+    },
+    "vision": {
+      "n": 9,
+      "mediana": 18.31,
+      "p95": 67.7
+    }
+  }
+}

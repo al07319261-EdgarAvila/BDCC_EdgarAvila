@@ -1,0 +1,13 @@
+{
+  "url": "http://127.0.0.1:8501",
+  "navegador": "Chromium",
+  "casos": [
+    "Conexión Streamlit a Flask interno",
+    "Inscripción con aclaración",
+    "Recuperación de SF6 y costo contextual",
+    "Solicitud y carga de foto",
+    "Clasificación de cámara y traza",
+    "Reinicio y reformulación"
+  ],
+  "correctos": 6
+}

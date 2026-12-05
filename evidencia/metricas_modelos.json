@@ -1,0 +1,790 @@
+{
+  "texto": {
+    "reporte": {
+      "actividades": {
+        "precision": 1.0,
+        "recall": 0.25,
+        "f1-score": 0.4,
+        "support": 4.0
+      },
+      "cancelar": {
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1-score": 0.8888888888888888,
+        "support": 4.0
+      },
+      "club": {
+        "precision": 0.5,
+        "recall": 0.75,
+        "f1-score": 0.6,
+        "support": 4.0
+      },
+      "contacto": {
+        "precision": 0.75,
+        "recall": 0.75,
+        "f1-score": 0.75,
+        "support": 4.0
+      },
+      "costo": {
+        "precision": 0.6666666666666666,
+        "recall": 0.5,
+        "f1-score": 0.5714285714285714,
+        "support": 4.0
+      },
+      "despedida": {
+        "precision": 0.6,
+        "recall": 0.75,
+        "f1-score": 0.6666666666666666,
+        "support": 4.0
+      },
+      "equipo": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 4.0
+      },
+      "inscripcion": {
+        "precision": 0.6,
+        "recall": 0.75,
+        "f1-score": 0.6666666666666666,
+        "support": 4.0
+      },
+      "juegos": {
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1-score": 0.8571428571428571,
+        "support": 4.0
+      },
+      "lugar": {
+        "precision": 0.75,
+        "recall": 0.75,
+        "f1-score": 0.75,
+        "support": 4.0
+      },
+      "saludo": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 4.0
+      },
+      "accuracy": 0.75,
+      "macro avg": {
+        "precision": 0.7878787878787878,
+        "recall": 0.75,
+        "f1-score": 0.740981240981241,
+        "support": 44.0
+      },
+      "weighted avg": {
+        "precision": 0.7878787878787878,
+        "recall": 0.75,
+        "f1-score": 0.740981240981241,
+        "support": 44.0
+      }
+    },
+    "matriz": [
+      [
+        1,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ]
+    ],
+    "clases": [
+      "actividades",
+      "cancelar",
+      "club",
+      "contacto",
+      "costo",
+      "despedida",
+      "equipo",
+      "inscripcion",
+      "juegos",
+      "lugar",
+      "saludo"
+    ],
+    "errores": [
+      {
+        "texto": "A qué hora termina",
+        "esperada": "lugar",
+        "predicha": "despedida"
+      },
+      {
+        "texto": "Hay Street Fighter 6",
+        "esperada": "juegos",
+        "predicha": "despedida"
+      },
+      {
+        "texto": "Cuántas veces se juntan",
+        "esperada": "actividades",
+        "predicha": "costo"
+      },
+      {
+        "texto": "Dónde puedo registrarme a Smash",
+        "esperada": "inscripcion",
+        "predicha": "contacto"
+      },
+      {
+        "texto": "Qué tarifa tiene el evento",
+        "esperada": "costo",
+        "predicha": "lugar"
+      },
+      {
+        "texto": "Quiero saber quiénes son",
+        "esperada": "club",
+        "predicha": "inscripcion"
+      },
+      {
+        "texto": "Cuál es el importe de inscripción",
+        "esperada": "costo",
+        "predicha": "inscripcion"
+      },
+      {
+        "texto": "Qué tipo de eventos hacen",
+        "esperada": "actividades",
+        "predicha": "club"
+      },
+      {
+        "texto": "Ya no tengo más preguntas",
+        "esperada": "despedida",
+        "predicha": "cancelar"
+      },
+      {
+        "texto": "Me comunicas con el staff",
+        "esperada": "contacto",
+        "predicha": "club"
+      },
+      {
+        "texto": "Cómo son las actividades del club",
+        "esperada": "actividades",
+        "predicha": "club"
+      }
+    ]
+  },
+  "vision": {
+    "reporte": {
+      "camara": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "audifonos": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 9.0
+      },
+      "laptop": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 17.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 36.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 36.0
+      }
+    },
+    "matriz": [
+      [
+        10,
+        0,
+        0
+      ],
+      [
+        0,
+        9,
+        0
+      ],
+      [
+        0,
+        0,
+        17
+      ]
+    ],
+    "clases": [
+      "camara",
+      "audifonos",
+      "laptop"
+    ],
+    "aceptadas": 35,
+    "correctas_aceptadas": 35,
+    "particiones": {
+      "train": {
+        "camara": 30,
+        "audifonos": 25,
+        "laptop": 48
+      },
+      "val": {
+        "camara": 10,
+        "audifonos": 8,
+        "laptop": 16
+      },
+      "test": {
+        "camara": 10,
+        "audifonos": 9,
+        "laptop": 17
+      }
+    },
+    "fuera_de_catalogo": [
+      {
+        "objeto": "cup",
+        "imagen": "image_0001.jpg",
+        "clase": "audifonos",
+        "puntuacion": 0.53015,
+        "margen": 0.29494,
+        "aceptada": false
+      },
+      {
+        "objeto": "cup",
+        "imagen": "image_0002.jpg",
+        "clase": "camara",
+        "puntuacion": 0.56466,
+        "margen": 0.28835,
+        "aceptada": false
+      },
+      {
+        "objeto": "cup",
+        "imagen": "image_0003.jpg",
+        "clase": "audifonos",
+        "puntuacion": 0.95123,
+        "margen": 0.92209,
+        "aceptada": true
+      },
+      {
+        "objeto": "cup",
+        "imagen": "image_0004.jpg",
+        "clase": "laptop",
+        "puntuacion": 0.52164,
+        "margen": 0.10281,
+        "aceptada": false
+      },
+      {
+        "objeto": "chair",
+        "imagen": "image_0001.jpg",
+        "clase": "audifonos",
+        "puntuacion": 0.73555,
+        "margen": 0.54973,
+        "aceptada": true
+      },
+      {
+        "objeto": "chair",
+        "imagen": "image_0002.jpg",
+        "clase": "laptop",
+        "puntuacion": 0.51403,
+        "margen": 0.09378,
+        "aceptada": false
+      },
+      {
+        "objeto": "chair",
+        "imagen": "image_0003.jpg",
+        "clase": "laptop",
+        "puntuacion": 0.41934,
+        "margen": 0.04649,
+        "aceptada": false
+      },
+      {
+        "objeto": "chair",
+        "imagen": "image_0004.jpg",
+        "clase": "audifonos",
+        "puntuacion": 0.5432,
+        "margen": 0.23563,
+        "aceptada": false
+      },
+      {
+        "objeto": "cellphone",
+        "imagen": "image_0001.jpg",
+        "clase": "camara",
+        "puntuacion": 0.44066,
+        "margen": 0.04522,
+        "aceptada": false
+      },
+      {
+        "objeto": "cellphone",
+        "imagen": "image_0002.jpg",
+        "clase": "audifonos",
+        "puntuacion": 0.43076,
+        "margen": 0.01377,
+        "aceptada": false
+      },
+      {
+        "objeto": "cellphone",
+        "imagen": "image_0003.jpg",
+        "clase": "audifonos",
+        "puntuacion": 0.87578,
+        "margen": 0.77876,
+        "aceptada": true
+      },
+      {
+        "objeto": "cellphone",
+        "imagen": "image_0004.jpg",
+        "clase": "audifonos",
+        "puntuacion": 0.58264,
+        "margen": 0.29567,
+        "aceptada": false
+      },
+      {
+        "objeto": "umbrella",
+        "imagen": "image_0001.jpg",
+        "clase": "audifonos",
+        "puntuacion": 0.94202,
+        "margen": 0.88908,
+        "aceptada": true
+      },
+      {
+        "objeto": "umbrella",
+        "imagen": "image_0002.jpg",
+        "clase": "audifonos",
+        "puntuacion": 0.644,
+        "margen": 0.30904,
+        "aceptada": false
+      },
+      {
+        "objeto": "umbrella",
+        "imagen": "image_0003.jpg",
+        "clase": "audifonos",
+        "puntuacion": 0.88009,
+        "margen": 0.77699,
+        "aceptada": true
+      },
+      {
+        "objeto": "umbrella",
+        "imagen": "image_0004.jpg",
+        "clase": "audifonos",
+        "puntuacion": 0.9667,
+        "margen": 0.94106,
+        "aceptada": true
+      },
+      {
+        "objeto": "watch",
+        "imagen": "image_0001.jpg",
+        "clase": "audifonos",
+        "puntuacion": 0.74397,
+        "margen": 0.55783,
+        "aceptada": true
+      },
+      {
+        "objeto": "watch",
+        "imagen": "image_0002.jpg",
+        "clase": "camara",
+        "puntuacion": 0.8531,
+        "margen": 0.76023,
+        "aceptada": true
+      },
+      {
+        "objeto": "watch",
+        "imagen": "image_0003.jpg",
+        "clase": "camara",
+        "puntuacion": 0.72776,
+        "margen": 0.50855,
+        "aceptada": true
+      },
+      {
+        "objeto": "watch",
+        "imagen": "image_0004.jpg",
+        "clase": "camara",
+        "puntuacion": 0.94561,
+        "margen": 0.89772,
+        "aceptada": true
+      }
+    ],
+    "historial": [
+      {
+        "epoca": 1,
+        "val_loss": 0.6407948136329651,
+        "val_accuracy": 0.9117647058823529
+      },
+      {
+        "epoca": 2,
+        "val_loss": 0.3232767581939697,
+        "val_accuracy": 0.9117647058823529
+      },
+      {
+        "epoca": 3,
+        "val_loss": 0.2010953277349472,
+        "val_accuracy": 0.9117647058823529
+      },
+      {
+        "epoca": 4,
+        "val_loss": 0.14870156347751617,
+        "val_accuracy": 0.9411764705882353
+      },
+      {
+        "epoca": 5,
+        "val_loss": 0.12149742245674133,
+        "val_accuracy": 0.9411764705882353
+      },
+      {
+        "epoca": 6,
+        "val_loss": 0.10569645464420319,
+        "val_accuracy": 0.9411764705882353
+      },
+      {
+        "epoca": 7,
+        "val_loss": 0.0957130715250969,
+        "val_accuracy": 0.9411764705882353
+      },
+      {
+        "epoca": 8,
+        "val_loss": 0.08890644460916519,
+        "val_accuracy": 0.9411764705882353
+      },
+      {
+        "epoca": 9,
+        "val_loss": 0.08419238775968552,
+        "val_accuracy": 0.9411764705882353
+      },
+      {
+        "epoca": 10,
+        "val_loss": 0.08038643002510071,
+        "val_accuracy": 0.9411764705882353
+      },
+      {
+        "epoca": 11,
+        "val_loss": 0.07748611271381378,
+        "val_accuracy": 0.9411764705882353
+      },
+      {
+        "epoca": 12,
+        "val_loss": 0.07463329285383224,
+        "val_accuracy": 0.9705882352941176
+      },
+      {
+        "epoca": 13,
+        "val_loss": 0.07241449505090714,
+        "val_accuracy": 0.9705882352941176
+      },
+      {
+        "epoca": 14,
+        "val_loss": 0.07033848017454147,
+        "val_accuracy": 0.9705882352941176
+      },
+      {
+        "epoca": 15,
+        "val_loss": 0.06855910271406174,
+        "val_accuracy": 1.0
+      },
+      {
+        "epoca": 16,
+        "val_loss": 0.06726023554801941,
+        "val_accuracy": 1.0
+      },
+      {
+        "epoca": 17,
+        "val_loss": 0.0658218264579773,
+        "val_accuracy": 1.0
+      },
+      {
+        "epoca": 18,
+        "val_loss": 0.06445163488388062,
+        "val_accuracy": 1.0
+      },
+      {
+        "epoca": 19,
+        "val_loss": 0.0629543885588646,
+        "val_accuracy": 1.0
+      },
+      {
+        "epoca": 20,
+        "val_loss": 0.06157589703798294,
+        "val_accuracy": 1.0
+      },
+      {
+        "epoca": 21,
+        "val_loss": 0.06047513335943222,
+        "val_accuracy": 1.0
+      },
+      {
+        "epoca": 22,
+        "val_loss": 0.05958379805088043,
+        "val_accuracy": 1.0
+      },
+      {
+        "epoca": 23,
+        "val_loss": 0.058542728424072266,
+        "val_accuracy": 1.0
+      },
+      {
+        "epoca": 24,
+        "val_loss": 0.05779542773962021,
+        "val_accuracy": 1.0
+      },
+      {
+        "epoca": 25,
+        "val_loss": 0.05684473365545273,
+        "val_accuracy": 1.0
+      },
+      {
+        "epoca": 26,
+        "val_loss": 0.05594243109226227,
+        "val_accuracy": 1.0
+      },
+      {
+        "epoca": 27,
+        "val_loss": 0.05509277805685997,
+        "val_accuracy": 1.0
+      },
+      {
+        "epoca": 28,
+        "val_loss": 0.054348282516002655,
+        "val_accuracy": 1.0
+      },
+      {
+        "epoca": 29,
+        "val_loss": 0.053679145872592926,
+        "val_accuracy": 1.0
+      },
+      {
+        "epoca": 30,
+        "val_loss": 0.053024809807538986,
+        "val_accuracy": 1.0
+      },
+      {
+        "epoca": 31,
+        "val_loss": 0.05236726999282837,
+        "val_accuracy": 1.0
+      },
+      {
+        "epoca": 32,
+        "val_loss": 0.05182718113064766,
+        "val_accuracy": 1.0
+      },
+      {
+        "epoca": 33,
+        "val_loss": 0.05125366151332855,
+        "val_accuracy": 1.0
+      },
+      {
+        "epoca": 34,
+        "val_loss": 0.05079594627022743,
+        "val_accuracy": 1.0
+      },
+      {
+        "epoca": 35,
+        "val_loss": 0.050321511924266815,
+        "val_accuracy": 1.0
+      },
+      {
+        "epoca": 36,
+        "val_loss": 0.04984762519598007,
+        "val_accuracy": 1.0
+      },
+      {
+        "epoca": 37,
+        "val_loss": 0.049466460943222046,
+        "val_accuracy": 1.0
+      },
+      {
+        "epoca": 38,
+        "val_loss": 0.04901618883013725,
+        "val_accuracy": 1.0
+      },
+      {
+        "epoca": 39,
+        "val_loss": 0.048723503947257996,
+        "val_accuracy": 1.0
+      },
+      {
+        "epoca": 40,
+        "val_loss": 0.048212043941020966,
+        "val_accuracy": 1.0
+      },
+      {
+        "epoca": 41,
+        "val_loss": 0.04777790233492851,
+        "val_accuracy": 1.0
+      },
+      {
+        "epoca": 42,
+        "val_loss": 0.04736210033297539,
+        "val_accuracy": 1.0
+      },
+      {
+        "epoca": 43,
+        "val_loss": 0.046999383717775345,
+        "val_accuracy": 1.0
+      },
+      {
+        "epoca": 44,
+        "val_loss": 0.04655955359339714,
+        "val_accuracy": 1.0
+      },
+      {
+        "epoca": 45,
+        "val_loss": 0.04619920626282692,
+        "val_accuracy": 1.0
+      },
+      {
+        "epoca": 46,
+        "val_loss": 0.045805756002664566,
+        "val_accuracy": 1.0
+      },
+      {
+        "epoca": 47,
+        "val_loss": 0.04540834575891495,
+        "val_accuracy": 1.0
+      },
+      {
+        "epoca": 48,
+        "val_loss": 0.04506340250372887,
+        "val_accuracy": 1.0
+      },
+      {
+        "epoca": 49,
+        "val_loss": 0.044781822711229324,
+        "val_accuracy": 1.0
+      },
+      {
+        "epoca": 50,
+        "val_loss": 0.04443195462226868,
+        "val_accuracy": 1.0
+      }
+    ]
+  }
+}
